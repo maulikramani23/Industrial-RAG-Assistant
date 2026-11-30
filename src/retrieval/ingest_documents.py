@@ -92,3 +92,10 @@ def ingest_pdf_directory(
         "chunks_processed": len(all_chunks),
         "collection_count": collection.count()
     }
+if __name__ == "__main__":
+    result = ingest_pdf_directory()
+
+    print("\nIngestion completed successfully!")
+    print(f"Files processed: {result['files_processed']}")
+    print(f"Chunks processed: {result['chunks_processed']}")
+    print(f"Total chunks in ChromaDB: {result['collection_count']}")

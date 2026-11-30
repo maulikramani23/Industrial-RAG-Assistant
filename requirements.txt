@@ -9,3 +9,5 @@ fastapi
 uvicorn[standard]
 streamlit
 requests
+ollama
+rank-bm25
