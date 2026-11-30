@@ -1,0 +1,33 @@
+
+# Python virtual environment
+.venv/
+
+# Python cache files
+__pycache__/
+*.py[cod]
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Allow example environment configuration
+!.env.example
+
+# ChromaDB local database
+.chroma/
+
+# Processed documents
+data/processed/
+
+# Original PDF documents
+data/raw/*.pdf
+
+# Logs
+*.log
+
+# VS Code settings
+.vscode/
+
+# Operating system files
+.DS_Store
+Thumbs.db

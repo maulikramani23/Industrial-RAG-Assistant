@@ -1,0 +1,11 @@
+pymupdf
+pandas
+numpy
+python-dotenv
+sentence-transformers
+chromadb
+openai
+fastapi
+uvicorn[standard]
+streamlit
+requests
